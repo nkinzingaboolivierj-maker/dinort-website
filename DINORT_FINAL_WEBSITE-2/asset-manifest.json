@@ -1,0 +1,853 @@
+{
+  "schemaVersion": 4,
+  "generated": "2026-10-30",
+  "comment": "Replaces schema v3. Lists every file received, what it is, and where it went. Backward note: the v3 keys brand, showreel, suppliedAssets and pendingSlots are kept in renamed or extended form.",
+  "brand": {
+    "navyToken": "#041528",
+    "navyStatus": "Working value, kept in one --navy variable per page. The logo itself samples to #01142F, a very close match. Not owner confirmed.",
+    "logo": {
+      "chosen": "assets/brand/dinort-group-logo.png",
+      "reversed": "assets/brand/dinort-group-logo-white.png",
+      "mark": "assets/brand/dinort-mark.png",
+      "original": "assets/brand/Minimalist_Dinort_Group_Logo.original.png",
+      "method": "Colour to alpha from the supplied lockup (single colour logo). No redraw. Raster only, about 1048 px wide.",
+      "icons": [
+        "favicon.ico",
+        "favicon-16x16.png",
+        "favicon-32x32.png",
+        "favicon-48x48.png",
+        "apple-touch-icon.png",
+        "icon-192.png",
+        "icon-512.png"
+      ],
+      "social": "og-image.png"
+    },
+    "legacy": "The D plus ring placeholder and the typographic wordmark are gone from all pages."
+  },
+  "showreel": {
+    "status": "RENDERED",
+    "file": "assets/media/showreel/dinort-showreel-720.mp4",
+    "lightFile": "assets/media/showreel/dinort-showreel-480.mp4",
+    "poster": "assets/media/showreel/poster.jpg",
+    "durationSeconds": 61.5,
+    "specs": "H.264 High, yuv420p, 24 fps, 1280x720 (and 854x480), no audio track, faststart",
+    "audio": "none, by design",
+    "chapters": [
+      {
+        "label": "Intro",
+        "start": 0
+      },
+      {
+        "label": "Film & Animation",
+        "start": 4.0
+      },
+      {
+        "label": "Animation & 3D",
+        "start": 22.2
+      },
+      {
+        "label": "Architecture",
+        "start": 31.0
+      },
+      {
+        "label": "AI & Software",
+        "start": 39.2
+      },
+      {
+        "label": "Close",
+        "start": 56.5
+      }
+    ],
+    "editDecisionList": [
+      {
+        "n": 1,
+        "id": "open-logo",
+        "source": "minimax-h3-max_b_DINORT_GROUP___PREMI.mp4",
+        "src_in": 0.5,
+        "src_out": 2.1,
+        "duration": 1.6,
+        "reel_start": 0,
+        "reel_end": 1.6
+      },
+      {
+        "n": 2,
+        "id": "title",
+        "source": "gemini-omni-1-1-flash_b_GLOBAL_STYLE_LOCK___.mp4",
+        "src_in": 2.0,
+        "src_out": 4.4,
+        "duration": 2.4,
+        "reel_start": 1.6,
+        "reel_end": 4.0
+      },
+      {
+        "n": 3,
+        "id": "film-title",
+        "source": "minimax-h3-max_a_GLOBAL_STYLE_LOCK_____1_.mp4",
+        "src_in": 4.6,
+        "src_out": 8.8,
+        "duration": 4.2,
+        "reel_start": 4.0,
+        "reel_end": 8.2
+      },
+      {
+        "n": 4,
+        "id": "film-sound",
+        "source": "wan2_6-t2v_a_DINORT_STYLE_LOCK__E.mp4",
+        "src_in": 0.0,
+        "src_out": 7.4,
+        "duration": 7.4,
+        "reel_start": 8.2,
+        "reel_end": 15.6
+      },
+      {
+        "n": 5,
+        "id": "stage",
+        "source": "minimax-h3-max_b_DINORT_STYLE_LOCK__E__2_.mp4",
+        "src_in": 3.0,
+        "src_out": 9.6,
+        "duration": 6.6,
+        "reel_start": 15.6,
+        "reel_end": 22.2
+      },
+      {
+        "n": 6,
+        "id": "fabrication",
+        "source": "a_DINORT_STYLE_LOCK__E.mp4",
+        "src_in": 3.5,
+        "src_out": 9.5,
+        "duration": 6.0,
+        "reel_start": 22.2,
+        "reel_end": 28.2
+      },
+      {
+        "n": 7,
+        "id": "ideas",
+        "source": "dreamina-seedance-2_0-720p_b_GLOBAL_STYLE_LOCK_____1_.mp4",
+        "src_in": 1.6,
+        "src_out": 4.4,
+        "duration": 2.8,
+        "reel_start": 28.2,
+        "reel_end": 31.0
+      },
+      {
+        "n": 8,
+        "id": "architecture",
+        "source": "a_DINORT_STYLE_LOCK__E__2_.mp4",
+        "src_in": 1.4,
+        "src_out": 9.6,
+        "duration": 8.2,
+        "reel_start": 31.0,
+        "reel_end": 39.2
+      },
+      {
+        "n": 9,
+        "id": "products",
+        "source": "flux-3-video_b_GLOBAL_STYLE_LOCK___.mp4",
+        "src_in": 1.2,
+        "src_out": 7.4,
+        "duration": 6.2,
+        "reel_start": 39.2,
+        "reel_end": 45.4
+      },
+      {
+        "n": 10,
+        "id": "dashboards",
+        "source": "kling-v3_b_DINORT_STYLE_LOCK__E.mp4",
+        "src_in": 0.3,
+        "src_out": 4.9,
+        "duration": 4.6,
+        "reel_start": 45.4,
+        "reel_end": 50.0
+      },
+      {
+        "n": 11,
+        "id": "devices",
+        "source": "gemini-omni-1_1-flash_b_DINORT_STYLE_LOCK__E__2_.mp4",
+        "src_in": 0.3,
+        "src_out": 6.8,
+        "duration": 6.5,
+        "reel_start": 50.0,
+        "reel_end": 56.5
+      },
+      {
+        "n": 12,
+        "id": "close",
+        "source": "minimax-h3-max_b_DINORT_GROUP___PREMI.mp4",
+        "src_in": 3.6,
+        "src_out": 8.6,
+        "duration": 5.0,
+        "reel_start": 56.5,
+        "reel_end": 61.5
+      }
+    ],
+    "page": "index.html, section home.showreel"
+  },
+  "siteMedia": {
+    "dinort-title-sequence": {
+      "video": "assets/media/clips/dinort-title-sequence.mp4",
+      "poster": "assets/media/clips/dinort-title-sequence.webp",
+      "durationSeconds": 2.4,
+      "category": "brand",
+      "pages": [
+        "index.html (selected work strip)",
+        "work.html",
+        "work.html only"
+      ],
+      "label": "none shown on the site",
+      "rights": "DINORT supplied. Generated with AI video tools from DINORT brand prompts. Concept work, not a client project.",
+      "status": "INTEGRATED"
+    },
+    "stories-in-motion": {
+      "video": "assets/media/clips/stories-in-motion.mp4",
+      "poster": "assets/media/clips/stories-in-motion.webp",
+      "durationSeconds": 4.2,
+      "category": "film",
+      "pages": [
+        "index.html (selected work strip)",
+        "studios.html",
+        "work.html"
+      ],
+      "label": "none shown on the site",
+      "rights": "DINORT supplied. Generated with AI video tools from DINORT brand prompts. Concept work, not a client project.",
+      "status": "INTEGRATED"
+    },
+    "film-and-sound": {
+      "video": "assets/media/clips/film-and-sound.mp4",
+      "poster": "assets/media/clips/film-and-sound.webp",
+      "durationSeconds": 7.4,
+      "category": "film",
+      "pages": [
+        "studios.html",
+        "work.html"
+      ],
+      "label": "none shown on the site",
+      "rights": "DINORT supplied. Generated with AI video tools from DINORT brand prompts. Concept work, not a client project.",
+      "status": "INTEGRATED"
+    },
+    "stage-and-signal": {
+      "video": "assets/media/clips/stage-and-signal.mp4",
+      "poster": "assets/media/clips/stage-and-signal.webp",
+      "durationSeconds": 9.6,
+      "category": "film",
+      "pages": [
+        "index.html (selected work strip)",
+        "studios.html",
+        "work.html"
+      ],
+      "label": "none shown on the site",
+      "rights": "DINORT supplied. Generated with AI video tools from DINORT brand prompts. Concept work, not a client project.",
+      "status": "INTEGRATED"
+    },
+    "digital-fabrication": {
+      "video": "assets/media/clips/digital-fabrication.mp4",
+      "poster": "assets/media/clips/digital-fabrication.webp",
+      "durationSeconds": 6.6,
+      "category": "animation-3d",
+      "pages": [
+        "index.html (selected work strip)",
+        "studios.html",
+        "work.html"
+      ],
+      "label": "none shown on the site",
+      "rights": "DINORT supplied. Generated with AI video tools from DINORT brand prompts. Concept work, not a client project.",
+      "status": "INTEGRATED"
+    },
+    "ideas-into-reality": {
+      "video": "assets/media/clips/ideas-into-reality.mp4",
+      "poster": "assets/media/clips/ideas-into-reality.webp",
+      "durationSeconds": 2.9,
+      "category": "animation-3d",
+      "pages": [
+        "studios.html",
+        "work.html"
+      ],
+      "label": "none shown on the site",
+      "rights": "DINORT supplied. Generated with AI video tools from DINORT brand prompts. Concept work, not a client project.",
+      "status": "INTEGRATED"
+    },
+    "architecture-concept": {
+      "video": "assets/media/clips/architecture-concept.mp4",
+      "poster": "assets/media/clips/architecture-concept.webp",
+      "durationSeconds": 8.8,
+      "category": "architecture",
+      "pages": [
+        "architecture.html",
+        "index.html (selected work strip)",
+        "work.html"
+      ],
+      "label": "none shown on the site",
+      "rights": "DINORT supplied. Generated with AI video tools from DINORT brand prompts. Concept work, not a client project.",
+      "status": "INTEGRATED"
+    },
+    "digital-products": {
+      "video": "assets/media/clips/digital-products.mp4",
+      "poster": "assets/media/clips/digital-products.webp",
+      "durationSeconds": 7.6,
+      "category": "ai-software",
+      "pages": [
+        "ai-software.html",
+        "work.html"
+      ],
+      "label": "none shown on the site",
+      "rights": "DINORT supplied. Generated with AI video tools from DINORT brand prompts. Concept work, not a client project.",
+      "status": "INTEGRATED"
+    },
+    "data-dashboards": {
+      "video": "assets/media/clips/data-dashboards.mp4",
+      "poster": "assets/media/clips/data-dashboards.webp",
+      "durationSeconds": 5.0,
+      "category": "ai-software",
+      "pages": [
+        "ai-software.html",
+        "work.html"
+      ],
+      "label": "none shown on the site",
+      "rights": "DINORT supplied. Generated with AI video tools from DINORT brand prompts. Concept work, not a client project.",
+      "status": "INTEGRATED"
+    },
+    "connected-devices": {
+      "video": "assets/media/clips/connected-devices.mp4",
+      "poster": "assets/media/clips/connected-devices.webp",
+      "durationSeconds": 8.6,
+      "category": "ai-software",
+      "pages": [
+        "ai-software.html",
+        "work.html"
+      ],
+      "label": "none shown on the site",
+      "rights": "DINORT supplied. Generated with AI video tools from DINORT brand prompts. Concept work, not a client project.",
+      "status": "INTEGRATED"
+    },
+    "ideas-begin-here": {
+      "video": "assets/media/clips/ideas-begin-here.mp4",
+      "poster": "assets/media/clips/ideas-begin-here.webp",
+      "durationSeconds": 2.1,
+      "category": "brand",
+      "pages": [
+        "work.html",
+        "work.html only"
+      ],
+      "label": "none shown on the site",
+      "rights": "DINORT supplied. Generated with AI video tools from DINORT brand prompts. Concept work, not a client project.",
+      "status": "INTEGRATED"
+    },
+    "brand-end-card": {
+      "video": "assets/media/clips/brand-end-card.mp4",
+      "poster": "assets/media/clips/brand-end-card.webp",
+      "durationSeconds": 5.0,
+      "category": "brand",
+      "pages": [
+        "work.html",
+        "work.html only"
+      ],
+      "label": "none shown on the site",
+      "rights": "DINORT supplied. Generated with AI video tools from DINORT brand prompts. Concept work, not a client project.",
+      "status": "INTEGRATED"
+    }
+  },
+  "suppliedAssets": [
+    {
+      "file": "4363aa359f1d22782993d00ce397a6ca.webp",
+      "bytes": 13784,
+      "md5": "18dc06a8f39dc697767e8f26047fe928",
+      "classification": "THIRD_PARTY_REFERENCE",
+      "status": "REFERENCE_ONLY",
+      "description": "Website design shot: health app landing page with a phone mockup on a cloud background.",
+      "placementOrDecision": "style reference only. Not published.",
+      "media": {
+        "width": 456,
+        "height": 342,
+        "channels": "srgb",
+        "alpha": "False"
+      }
+    },
+    {
+      "file": "6661ab67a75fce245f8d5e8a6899f076.webp",
+      "bytes": 23066,
+      "md5": "f06fb4c041ff730aa54011bc139e01e4",
+      "classification": "THIRD_PARTY_REFERENCE",
+      "status": "REFERENCE_ONLY",
+      "description": "Website design shot: real estate site with a timber house and statistics.",
+      "placementOrDecision": "style reference only. Not published.",
+      "media": {
+        "width": 456,
+        "height": 342,
+        "channels": "srgba",
+        "alpha": "True"
+      }
+    },
+    {
+      "file": "Abstract_Navy_D-N_Monogram_Emblem__1_.png",
+      "bytes": 377055,
+      "md5": "a3073e2ada61ba8898e111b58a0b071a",
+      "classification": "DINORT_OWNED",
+      "status": "DROPPED_BY_DECISION",
+      "description": "The D N monogram alone, navy, on white. Same mark that sits inside the chosen lockup.",
+      "placementOrDecision": "not used, by the owner's decision to use the DINORT Group lockup.",
+      "media": {
+        "width": 1672,
+        "height": 941,
+        "channels": "srgba",
+        "alpha": "True"
+      }
+    },
+    {
+      "file": "Abstract_Navy_D-N_Monogram_Emblem__1__1.png",
+      "bytes": 377055,
+      "md5": "a3073e2ada61ba8898e111b58a0b071a",
+      "classification": "DINORT_OWNED",
+      "status": "NOT_USED_DUPLICATE",
+      "description": "Byte-identical duplicate of the emblem above.",
+      "placementOrDecision": "not used",
+      "duplicate_of": "Abstract_Navy_D-N_Monogram_Emblem__1_.png",
+      "media": {
+        "width": 1672,
+        "height": 941,
+        "channels": "srgba",
+        "alpha": "True"
+      }
+    },
+    {
+      "file": "Aplle_watch_animation.glb",
+      "bytes": 23007660,
+      "md5": "0fb3229f328d55c48e60589fd5e1b089",
+      "classification": "UNVERIFIED",
+      "status": "BLOCKED_RIGHTS_AND_SIZE",
+      "description": "glTF binary exported from Blender 4.5: a smartwatch product model named Apple Smart Watch inside a studio rig (softboxes), 40 meshes, 216,646 vertices, 24 textures (about 15 MB of images), 4 animations (two of 4.33 s). 23 MB.",
+      "placementOrDecision": "not published and not copied into the ZIP. Reasons: Apple product likeness with no stated author or license, and 23 MB would break the page weight budget. To use it: confirm rights, compress textures (for example gltf-transform optimize), then add a viewer."
+    },
+    {
+      "file": "Aplle_watch_animation_1.glb",
+      "bytes": 23007660,
+      "md5": "0fb3229f328d55c48e60589fd5e1b089",
+      "classification": "UNVERIFIED",
+      "status": "NOT_USED_DUPLICATE",
+      "description": "Byte-identical duplicate of Aplle_watch_animation.glb.",
+      "placementOrDecision": "not used",
+      "duplicate_of": "Aplle_watch_animation.glb"
+    },
+    {
+      "file": "DINORT_FINAL_WEBSITE.zip",
+      "bytes": 184984,
+      "md5": "c5d3350712066c5232daa747cb87a99d",
+      "classification": "DINORT_OWNED",
+      "status": "INPUT_SOURCE",
+      "description": "The Stage 3 website source (13 HTML pages, docs, manifest, sitemap, robots).",
+      "placementOrDecision": "This was the starting point. Every claim in its reports was re-checked against the files."
+    },
+    {
+      "file": "Minimalist_Dinort_Group_Logo.png",
+      "bytes": 1309806,
+      "md5": "6a1de36126b5068fa94231dd14010c52",
+      "classification": "DINORT_OWNED",
+      "status": "INTEGRATED",
+      "description": "DINORT Group logo (D N mark above DINORT and GROUP), navy on an opaque light grey patterned background.",
+      "placementOrDecision": "Chosen logo. Background removed by luminance to alpha (single colour logo). Used in every nav, the home hero and as source for favicons and the social card. Original kept in assets/brand.",
+      "media": {
+        "width": 1672,
+        "height": 941,
+        "channels": "srgb",
+        "alpha": "False"
+      }
+    },
+    {
+      "file": "Recording_2026-04-18_120352.mp4",
+      "bytes": 3854765,
+      "md5": "be41632eb53d036c9e69cf73344a05d1",
+      "classification": "UNVERIFIED",
+      "status": "BLOCKED_RIGHTS",
+      "description": "Screen recording of a white sculptural villa model turning in a 3D viewer. The viewer overlay shows a SAVE VIEW button. Who made the model and the viewer is not stated.",
+      "placementOrDecision": "not published. Architecture page uses the architecture-concept clip instead. Publish only after confirming DINORT made or licensed the model.",
+      "media": {
+        "width": 1182,
+        "height": 624,
+        "aspect": 1.894,
+        "duration_s": 9.53,
+        "fps": 30.0,
+        "codec": "h264",
+        "audio_track": true
+      }
+    },
+    {
+      "file": "Recording_2026-04-18_120352_1.mp4",
+      "bytes": 3854765,
+      "md5": "be41632eb53d036c9e69cf73344a05d1",
+      "classification": "UNVERIFIED",
+      "status": "NOT_USED_DUPLICATE",
+      "description": "Byte-identical duplicate of Recording_2026-04-18_120352.mp4.",
+      "placementOrDecision": "not used",
+      "duplicate_of": "Recording_2026-04-18_120352.mp4",
+      "media": {
+        "width": 1182,
+        "height": 624,
+        "aspect": 1.894,
+        "duration_s": 9.53,
+        "fps": 30.0,
+        "codec": "h264",
+        "audio_track": true
+      }
+    },
+    {
+      "file": "a_DINORT_STYLE_LOCK__E.mp4",
+      "bytes": 9125187,
+      "md5": "4b3ce691f926e4a75874b626f582ee06",
+      "classification": "DINORT_OWNED",
+      "status": "INTEGRATED",
+      "description": "Starts with the DINORT Group logo on an opaque patterned background (0 to 3.3 s), then a close view of a 3D printer building a white faceted polyhedron on a navy set.",
+      "placementOrDecision": "clip digital-fabrication (src 3.4 to 10.0 s); showreel segment 6 (src 3.5 to 9.5 s). Logo intro cut because the pattern background is baked in.",
+      "media": {
+        "width": 1920,
+        "height": 1088,
+        "aspect": 1.765,
+        "duration_s": 10.1,
+        "fps": 48.0,
+        "codec": "h264",
+        "audio_track": true
+      }
+    },
+    {
+      "file": "a_DINORT_STYLE_LOCK__E__2_.mp4",
+      "bytes": 5104533,
+      "md5": "c7b842c2dd38122b91e3ec34fd65d2a3",
+      "classification": "DINORT_OWNED",
+      "status": "INTEGRATED",
+      "description": "A wireframe floor plan resolves into a white building model with glass walls and visible interior floors, turning on a navy reflective base. Logo flash on an opaque background at the very start.",
+      "placementOrDecision": "clip architecture-concept (src 1.3 to 10.0 s); showreel segment 8 (src 1.4 to 9.6 s). First 1.3 s cut (opaque logo frame).",
+      "media": {
+        "width": 1280,
+        "height": 720,
+        "aspect": 1.778,
+        "duration_s": 10.08,
+        "fps": 24.0,
+        "codec": "h264",
+        "audio_track": true
+      }
+    },
+    {
+      "file": "dreamina-seedance-2_0-720p_b_GLOBAL_STYLE_LOCK_____1_.mp4",
+      "bytes": 2134684,
+      "md5": "40ee9cd1c70179bb1b94a5d1a515306d",
+      "classification": "DINORT_OWNED",
+      "status": "INTEGRATED",
+      "description": "Kinetic typography: white cubes and blocks assemble around the words Turn Ideas Into Reality and From Concept To Creation on navy. Text is partly hidden by the blocks near the end.",
+      "placementOrDecision": "clip ideas-into-reality (src 1.6 to 4.4 s); showreel segment 7. Tail cut where the text breaks.",
+      "media": {
+        "width": 1280,
+        "height": 720,
+        "aspect": 1.778,
+        "duration_s": 5.06,
+        "fps": 24.0,
+        "codec": "h264",
+        "audio_track": true
+      }
+    },
+    {
+      "file": "dreamina-seedance-2_0-720p_b_GLOBAL_STYLE_LOCK_____1__1.mp4",
+      "bytes": 2134684,
+      "md5": "40ee9cd1c70179bb1b94a5d1a515306d",
+      "classification": "DINORT_OWNED",
+      "status": "NOT_USED_DUPLICATE",
+      "description": "Byte-identical duplicate of the file above.",
+      "placementOrDecision": "not used",
+      "duplicate_of": "dreamina-seedance-2_0-720p_b_GLOBAL_STYLE_LOCK_____1_.mp4",
+      "media": {
+        "width": 1280,
+        "height": 720,
+        "aspect": 1.778,
+        "duration_s": 5.06,
+        "fps": 24.0,
+        "codec": "h264",
+        "audio_track": true
+      }
+    },
+    {
+      "file": "files__3_.zip",
+      "bytes": 1416002,
+      "md5": "4a23e412cd2df0f5d2ae8865314d6602",
+      "classification": "THIRD_PARTY_REFERENCE",
+      "status": "NOT_RELEVANT",
+      "description": "ZIP containing two unrelated archives (xr-system v1.2.0 and xr-mobile-app v1.0.0): a point of sale backend and mobile wrapper. No DINORT website content. The owner confirmed it was sent by mistake.",
+      "placementOrDecision": "not used and not included."
+    },
+    {
+      "file": "flux-3-video_b_GLOBAL_STYLE_LOCK___.mp4",
+      "bytes": 2221694,
+      "md5": "9a26af80ecfa587f446d9bcedaa399cb",
+      "classification": "DINORT_OWNED",
+      "status": "INTEGRATED",
+      "description": "Line drawn browser, phone and dashboard screens assemble under Built for what's next, Web, Mobile, Dashboards, then wipe out.",
+      "placementOrDecision": "clip digital-products (src 1.0 to 8.6 s); showreel segment 9 (src 1.2 to 7.4 s).",
+      "media": {
+        "width": 1280,
+        "height": 704,
+        "aspect": 1.818,
+        "duration_s": 10.04,
+        "fps": 24.0,
+        "codec": "h264",
+        "audio_track": true
+      }
+    },
+    {
+      "file": "flux-3-video_b_GLOBAL_STYLE_LOCK_____2_.mp4",
+      "bytes": 2221694,
+      "md5": "9a26af80ecfa587f446d9bcedaa399cb",
+      "classification": "DINORT_OWNED",
+      "status": "NOT_USED_DUPLICATE",
+      "description": "Byte-identical duplicate of flux-3-video_b_GLOBAL_STYLE_LOCK___.mp4.",
+      "placementOrDecision": "not used",
+      "duplicate_of": "flux-3-video_b_GLOBAL_STYLE_LOCK___.mp4",
+      "media": {
+        "width": 1280,
+        "height": 704,
+        "aspect": 1.818,
+        "duration_s": 10.04,
+        "fps": 24.0,
+        "codec": "h264",
+        "audio_track": true
+      }
+    },
+    {
+      "file": "gemini-omni-1-1-flash_b_GLOBAL_STYLE_LOCK___.mp4",
+      "bytes": 2251691,
+      "md5": "651d7ba11481397e146d774fd91441f7",
+      "classification": "DINORT_OWNED",
+      "status": "INTEGRATED",
+      "description": "Title sequence: DINORT Group, Creative Technology, Innovate Design Develop, Discover the future, with a burst of white shards. Overlapping duplicate text in the first 1.5 s.",
+      "placementOrDecision": "clip dinort-title-sequence (src 2.0 to 4.4 s); showreel segment 2.",
+      "media": {
+        "width": 1280,
+        "height": 720,
+        "aspect": 1.778,
+        "duration_s": 5.01,
+        "fps": 24.0,
+        "codec": "h264",
+        "audio_track": true
+      }
+    },
+    {
+      "file": "gemini-omni-1_1-flash_b_DINORT_STYLE_LOCK__E__2_.mp4",
+      "bytes": 4363631,
+      "md5": "e87efaf5eb50f0877992b003bd4f71ac",
+      "classification": "DINORT_OWNED",
+      "status": "INTEGRATED",
+      "description": "White and metal smart devices linked by glowing white lines, ending on a top down network map with charts.",
+      "placementOrDecision": "clip connected-devices (src 0.0 to 8.6 s); showreel segment 11 (src 0.3 to 6.8 s).",
+      "media": {
+        "width": 1280,
+        "height": 720,
+        "aspect": 1.778,
+        "duration_s": 10.03,
+        "fps": 24.0,
+        "codec": "h264",
+        "audio_track": true
+      }
+    },
+    {
+      "file": "gemini-omni-flash_b_GLOBAL_STYLE_LOCK_____1_.mp4",
+      "bytes": 2494479,
+      "md5": "d5779090a7d18f2469261d37d52267eb",
+      "classification": "DINORT_OWNED",
+      "status": "INTEGRATED",
+      "description": "A line draws through a circuit pattern, then bold white capitals read Ideas Begin Here over navy hexagons. Duplicate overlapping text early on.",
+      "placementOrDecision": "clip ideas-begin-here (src 2.9 to 5.0 s). Not in the showreel (same message as Turn Ideas Into Reality).",
+      "media": {
+        "width": 1280,
+        "height": 720,
+        "aspect": 1.778,
+        "duration_s": 5.03,
+        "fps": 24.0,
+        "codec": "h264",
+        "audio_track": true
+      }
+    },
+    {
+      "file": "gemini-omni-flash_b_GLOBAL_STYLE_LOCK_____1__1.mp4",
+      "bytes": 2494479,
+      "md5": "d5779090a7d18f2469261d37d52267eb",
+      "classification": "DINORT_OWNED",
+      "status": "NOT_USED_DUPLICATE",
+      "description": "Byte-identical duplicate of gemini-omni-flash_b_GLOBAL_STYLE_LOCK_____1_.mp4.",
+      "placementOrDecision": "not used",
+      "duplicate_of": "gemini-omni-flash_b_GLOBAL_STYLE_LOCK_____1_.mp4",
+      "media": {
+        "width": 1280,
+        "height": 720,
+        "aspect": 1.778,
+        "duration_s": 5.03,
+        "fps": 24.0,
+        "codec": "h264",
+        "audio_track": true
+      }
+    },
+    {
+      "file": "kling-v3_b_DINORT_STYLE_LOCK__E.mp4",
+      "bytes": 12776957,
+      "md5": "3b4702509b431b049330b7ccecac19c4",
+      "classification": "DINORT_OWNED",
+      "status": "INTEGRATED",
+      "description": "Three layered glass-like dashboard panels with block graphics, bar charts and a line graph over a dark studio floor.",
+      "placementOrDecision": "clip data-dashboards (src 0.0 to 5.0 s); showreel segment 10 (src 0.3 to 4.9 s).",
+      "media": {
+        "width": 1920,
+        "height": 1080,
+        "aspect": 1.778,
+        "duration_s": 5.04,
+        "fps": 24.0,
+        "codec": "h264",
+        "audio_track": true
+      }
+    },
+    {
+      "file": "minimax-h3-max_a_GLOBAL_STYLE_LOCK_____1_.mp4",
+      "bytes": 7117455,
+      "md5": "33761751e407a047a8c30f16a529b48b",
+      "classification": "DINORT_OWNED",
+      "status": "INTEGRATED",
+      "description": "Title card: a white frame outline opens around Stories in Motion, Film and Cinematic Video, with the label Media and Entertainment.",
+      "placementOrDecision": "clip stories-in-motion (src 4.6 to 8.8 s); showreel segment 3.",
+      "media": {
+        "width": 1344,
+        "height": 768,
+        "aspect": 1.75,
+        "duration_s": 10.14,
+        "fps": 24.0,
+        "codec": "h264",
+        "audio_track": true
+      }
+    },
+    {
+      "file": "minimax-h3-max_b_DINORT_GROUP___PREMI.mp4",
+      "bytes": 5961682,
+      "md5": "0d3bebd9f98f61ef01110b833916b2a8",
+      "classification": "DINORT_OWNED",
+      "status": "INTEGRATED",
+      "description": "Brand end card: logo reveal, then logo with the line Creative vision. Intelligent technology., two call and WhatsApp numbers and the address Norrsken House, Kigali.",
+      "placementOrDecision": "clip brand-end-card (src 3.6 to 8.6 s); showreel segments 1 (src 0.5 to 2.1 s) and 12 (src 3.6 to 8.6 s). Phone numbers appear only inside this video; they were not copied into page text.",
+      "media": {
+        "width": 1344,
+        "height": 768,
+        "aspect": 1.75,
+        "duration_s": 10.14,
+        "fps": 24.0,
+        "codec": "h264",
+        "audio_track": true
+      }
+    },
+    {
+      "file": "minimax-h3-max_b_DINORT_STYLE_LOCK__E__2_.mp4",
+      "bytes": 8156880,
+      "md5": "fae03dfbad393ff8cc967546198abea5",
+      "classification": "DINORT_OWNED",
+      "status": "INTEGRATED",
+      "description": "A white stage with a navy back wall, a line drawn figure that turns into a white waveform, ending on a wide auditorium.",
+      "placementOrDecision": "clip stage-and-signal (src 0.4 to 10.0 s); showreel segment 5 (src 3.0 to 9.6 s).",
+      "media": {
+        "width": 1344,
+        "height": 768,
+        "aspect": 1.75,
+        "duration_s": 10.14,
+        "fps": 24.0,
+        "codec": "h264",
+        "audio_track": true
+      }
+    },
+    {
+      "file": "preview__5_.webp",
+      "bytes": 66420,
+      "md5": "a3aa4231d5e529a0c7a4f99892fecd94",
+      "classification": "THIRD_PARTY_REFERENCE",
+      "status": "REFERENCE_ONLY",
+      "description": "Screenshot collage of dark themed website designs (an email for developers page, a project planning tool page, a link analytics dashboard) with heading size notes.",
+      "placementOrDecision": "style reference only. Not published.",
+      "media": {
+        "width": 1456,
+        "height": 839,
+        "channels": "srgb",
+        "alpha": "False"
+      }
+    },
+    {
+      "file": "preview__8_.webp",
+      "bytes": 173528,
+      "md5": "e00243556aaa7f0500e16e6e653b3a87",
+      "classification": "UNVERIFIED",
+      "status": "BLOCKED_RIGHTS",
+      "description": "Abstract blue particle field with radiating dotted lines and bokeh. No author or license given; looks like a stock or wallpaper image.",
+      "placementOrDecision": "not published. Could serve as a hero background if the owner confirms the license.",
+      "media": {
+        "width": 1456,
+        "height": 819,
+        "channels": "srgb",
+        "alpha": "False"
+      }
+    },
+    {
+      "file": "preview__9_.webp",
+      "bytes": 51198,
+      "md5": "d29d9b9b7889001cb62f77a85ecc9a60",
+      "classification": "UNVERIFIED",
+      "status": "BLOCKED_RIGHTS",
+      "description": "Digitally painted sci-fi scene: a blue night sky, a lake, rocks, a spaceship and a domed base. No author or license given.",
+      "placementOrDecision": "not published. Not related to a DINORT discipline.",
+      "media": {
+        "width": 1456,
+        "height": 819,
+        "channels": "srgb",
+        "alpha": "False"
+      }
+    },
+    {
+      "file": "still-701a11f4fef7685770dfa371adaba386.webp",
+      "bytes": 11624,
+      "md5": "a0cbffe9520db5e1a4171cdb5fecafd8",
+      "classification": "THIRD_PARTY_REFERENCE",
+      "status": "REFERENCE_ONLY",
+      "description": "Website design shot: Make Complex Data Human Readable, with a 3D sensor object.",
+      "placementOrDecision": "style reference only. Not published.",
+      "media": {
+        "width": 456,
+        "height": 342,
+        "channels": "srgb",
+        "alpha": "False"
+      }
+    },
+    {
+      "file": "still-7936ef340123a979d5072eb308bed8a5.webp",
+      "bytes": 15488,
+      "md5": "f349ead9664e2cead639a9b476c3862e",
+      "classification": "THIRD_PARTY_REFERENCE",
+      "status": "REFERENCE_ONLY",
+      "description": "Website design shot: a matcha drink product page.",
+      "placementOrDecision": "style reference only. Not published.",
+      "media": {
+        "width": 456,
+        "height": 342,
+        "channels": "srgb",
+        "alpha": "False"
+      }
+    },
+    {
+      "file": "wan2_6-t2v_a_DINORT_STYLE_LOCK__E.mp4",
+      "bytes": 6939011,
+      "md5": "568b2504c2bd4158cf8d247eed95635b",
+      "classification": "DINORT_OWNED",
+      "status": "INTEGRATED",
+      "description": "A film strip frame, a white silhouette, a large white waveform, then a pen drawing a signal on a drafting table among floating shapes.",
+      "placementOrDecision": "clip film-and-sound (src 0.0 to 7.4 s); showreel segment 4.",
+      "media": {
+        "width": 1920,
+        "height": 1080,
+        "aspect": 1.778,
+        "duration_s": 8.03,
+        "fps": 30.0,
+        "codec": "h264",
+        "audio_track": true
+      }
+    }
+  ],
+  "pendingSlots": [
+    "interactive.demo (no gameplay or interactive capture was supplied)",
+    "academy.learning (no teaching footage was supplied)"
+  ],
+  "visibleLabelPolicy": "No AI or concept wording is shown on the site, by the owner's request. Provenance (made with AI video tools from DINORT prompts) is recorded here and in each entry's rights field."
+}

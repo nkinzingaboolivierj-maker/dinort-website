@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<script>document.documentElement.classList.remove('no-js');</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DINORT Group | Creative Technology Institution</title>
+<meta name="description" content="DINORT Group is a creative technology institution working across film and animation, interactive experiences, AI and software, and architectural visualization.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:title" content="DINORT Group | Creative Technology Institution">
+<meta property="og:description" content="Founded in Kigali. Built for the world.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dinortgroup.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<meta property="og:image" content="https://dinortgroup.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://dinortgroup.com/og-image.png">
+<style>
+:root{--canvas:#FFFFFF;--canvas-soft:#F5F7FA;--navy:#041528;--navy-deep:#02090F;--navy-soft:#2A3B4D;--text-primary:var(--navy);--text-secondary:#4A5866;--text-tertiary:#79838F;--hairline:rgba(4,21,40,0.10);--hairline-strong:rgba(4,21,40,0.22);--accent-dim:rgba(4,21,40,0.06);--accent-soft:rgba(4,21,40,0.45);--on-navy:#FFFFFF;--on-navy-muted:rgba(255,255,255,0.62);--ease-calm:cubic-bezier(0.16,1,0.3,1);--font-display:'Montserrat','Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;--font-body:'Inter',-apple-system,'Segoe UI',system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--canvas);color:var(--text-primary);font-family:var(--font-body);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img,svg,video,canvas{display:block;max-width:100%}
+::selection{background:var(--accent-dim)}
+:focus-visible{outline:1.5px solid var(--navy);outline-offset:4px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.skip-link{position:absolute;left:-9999px;top:0}
+.skip-link:focus{left:16px;top:16px;z-index:400;background:var(--navy);color:var(--on-navy);padding:10px 16px;border-radius:4px;font-size:13px}
+.scroll-progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--navy);z-index:200}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:24px 0;transition:background 400ms var(--ease-calm),border-color 400ms var(--ease-calm);border-bottom:1px solid transparent;view-transition-name:site-nav}
+.nav.is-scrolled{background:rgba(255,255,255,0.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--hairline)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.nav-logo{display:flex;align-items:center;margin-right:auto}
+.nav-links{display:flex;gap:48px;list-style:none}
+.nav-links a{position:relative;font-size:13px;color:var(--text-secondary);letter-spacing:0.02em;transition:color 150ms var(--ease-calm)}
+.nav-links a::after{content:'';position:absolute;left:0;right:0;bottom:-3px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform 400ms var(--ease-calm)}
+.nav-links a:hover::after,.nav-links a.is-current::after{transform:scaleX(1);transform-origin:left}
+.nav-links a:hover,.nav-links a.is-current{color:var(--text-primary)}
+.nav-toggle-input{display:none}
+.nav-toggle-btn{display:none;cursor:pointer;background:none;border:none;padding:6px;color:var(--text-primary)}
+@media (max-width:640px){.nav-toggle-btn{display:block}.nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:rgba(255,255,255,0.97);border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline);padding:8px 32px 24px}.nav-links li{border-top:1px solid var(--hairline)}.nav-links li:first-child{border-top:none}.nav-links a{display:block;padding:16px 0;font-size:14px}.nav-toggle-input:checked ~ .nav-links{display:flex}.cmdk-trigger{display:none}}
+.cmdk-trigger{display:flex;align-items:center;gap:6px;background:none;border:1px solid var(--hairline-strong);border-radius:4px;padding:5px 10px;color:var(--text-secondary);font-size:12px;cursor:pointer}
+.cmdk-trigger:hover{border-color:var(--accent-soft);color:var(--text-primary)}
+.cmdk-kbd{font-size:11px;border:1px solid var(--hairline-strong);border-radius:3px;padding:1px 5px}
+.cmdk-overlay{position:fixed;inset:0;z-index:300;background:rgba(4,21,40,0.35);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);display:flex;align-items:flex-start;justify-content:center;padding-top:14vh;opacity:0;transition:opacity 0.2s var(--ease-calm)}
+.cmdk-overlay[hidden]{display:none}
+.cmdk-overlay.is-open{opacity:1}
+.cmdk-panel{width:min(560px,92vw);background:var(--canvas);border:1px solid var(--hairline-strong);border-radius:16px;overflow:hidden;box-shadow:0 24px 60px rgba(4,21,40,0.18);transform:translateY(-10px) scale(0.98);transition:transform 0.2s var(--ease-calm)}
+.cmdk-overlay.is-open .cmdk-panel{transform:translateY(0) scale(1)}
+.cmdk-input{width:100%;border:none;border-bottom:1px solid var(--hairline);background:none;padding:16px 20px;font-size:16px;color:var(--text-primary);font-family:var(--font-body)}
+.cmdk-input:focus{outline:none}
+.cmdk-list{list-style:none;max-height:340px;overflow-y:auto;padding:8px}
+.cmdk-item{display:flex;flex-direction:column;gap:2px;padding:10px 12px;border-radius:4px;cursor:pointer}
+.cmdk-item.is-active{background:var(--accent-dim)}
+.cmdk-item-name{font-size:14px;font-weight:500}
+.cmdk-item-desc{font-size:12.5px;color:var(--text-tertiary)}
+.cmdk-empty{padding:20px;text-align:center;color:var(--text-tertiary);font-size:13.5px}
+.hero{position:relative;min-height:92svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:96px 32px}
+.hero-eyebrow{font-size:12px;letter-spacing:0.22em;text-transform:uppercase;color:var(--text-secondary);margin-bottom:24px}
+.hero-tag{margin-top:24px;font-size:clamp(16px,2.4vw,20px);color:var(--text-secondary);max-width:520px}
+.hero-scroll{position:absolute;bottom:48px;left:50%;transform:translateX(-50%);width:1px;height:40px;background:linear-gradient(to bottom,transparent,var(--hairline-strong))}
+.hero-scroll::after{content:'';position:absolute;top:0;left:-2px;width:5px;height:5px;border-radius:50%;background:var(--navy);animation:drip 2.6s var(--ease-calm) infinite}
+@keyframes drip{0%{top:0;opacity:1}80%{opacity:0.4}100%{top:36px;opacity:0}}
+section{padding:96px 0}
+.section-head{max-width:640px;margin-bottom:64px}
+.eyebrow{display:block;font-size:12px;letter-spacing:0.18em;text-transform:uppercase;color:var(--navy-soft);margin-bottom:16px}
+h2{font-family:var(--font-display);font-weight:500;font-size:clamp(28px,4vw,42px);letter-spacing:-0.01em;line-height:1.15;margin-bottom:16px}
+.section-sub{color:var(--text-secondary);font-size:16px;max-width:480px}
+.mission{min-height:60svh;display:flex;align-items:center;justify-content:center}
+.mission-text{max-width:820px;text-align:center;font-family:var(--font-display);font-weight:500;font-size:clamp(24px,4.6vw,46px);line-height:1.35}
+.mission-text .word{display:inline-block;opacity:0.16;filter:blur(2px);transition:opacity 0.7s var(--ease-calm),filter 0.7s var(--ease-calm)}
+.mission-text .word.is-lit{opacity:1;filter:blur(0)}
+.mission-text .accent-word{color:var(--navy-soft)}
+.showreel{background:var(--navy);color:var(--on-navy)}
+.showreel .eyebrow{color:var(--on-navy-muted)}
+.showreel h2{color:var(--on-navy)}
+.showreel .section-sub{color:var(--on-navy-muted)}
+.showreel-slot{margin-top:48px;border:1px solid rgba(255,255,255,0.18);border-radius:8px;overflow:hidden}
+.showreel-still{aspect-ratio:21/9;display:flex;align-items:center;justify-content:center;background:var(--navy-deep)}
+.showreel-still video{width:100%;height:100%;object-fit:cover;border:none}
+.showreel-note{padding:16px 24px;font-size:13px;color:var(--on-navy-muted);border-top:1px solid rgba(255,255,255,0.12)}
+.selected-work{background:var(--canvas-soft)}
+.work-row{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.work-link{font-size:14px;font-weight:500;color:var(--text-secondary)}
+.work-link:hover{color:var(--text-primary)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--hairline);border:1px solid var(--hairline);border-radius:8px;overflow:hidden}
+.card{background:var(--canvas);padding:48px 32px;opacity:0;transform:translateY(14px);transition:background 400ms var(--ease-calm),transform 0.6s var(--ease-calm),opacity 0.6s var(--ease-calm)}
+.grid.is-visible .card{opacity:1;transform:translateY(0)}
+.card:hover{background:var(--canvas-soft)}
+.card-name{font-weight:600;font-size:18px;margin-bottom:12px}
+.card-desc{color:var(--text-secondary);font-size:14.5px;line-height:1.55}
+@media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid{grid-template-columns:1fr}}
+.philosophy{text-align:center}
+.philosophy-lede{font-family:var(--font-display);font-weight:500;font-size:clamp(30px,5vw,54px);margin-bottom:64px}
+.philosophy-lines{max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:24px}
+.philosophy-lines p{color:var(--text-secondary);font-size:17px}
+.process{display:flex;gap:24px}
+.process-step{flex:1;padding-top:24px;border-top:1px solid var(--hairline-strong)}
+.process-index{font-size:12px;color:var(--navy-soft);letter-spacing:0.1em;margin-bottom:12px;display:block}
+.process-name{font-weight:600;font-size:17px;margin-bottom:8px}
+.process-desc{color:var(--text-secondary);font-size:14px}
+@media (max-width:800px){.process{flex-direction:column;gap:48px}}
+.partner{text-align:center}
+.partner-inner{max-width:600px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:12px;margin-top:48px;padding:14px 28px;border:1px solid var(--hairline-strong);border-radius:8px;font-size:14.5px;font-weight:500;transition:border-color 400ms var(--ease-calm),background 400ms var(--ease-calm)}
+.btn:hover{border-color:var(--accent-soft);background:var(--accent-dim)}
+.btn:active{transform:scale(0.98)}
+footer{position:relative;padding:64px 0 32px;background:var(--navy);color:var(--on-navy)}
+footer::before{content:'';position:absolute;top:-48px;left:0;right:0;height:48px;background:linear-gradient(to bottom,transparent,var(--navy));pointer-events:none}
+.footer-main{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:48px;padding-bottom:48px}
+.footer-tagline{color:var(--on-navy-muted);font-size:13.5px;margin-top:12px;max-width:220px;line-height:1.55}
+.footer-col{display:flex;flex-direction:column;gap:12px}
+.footer-col-title{font-size:11.5px;letter-spacing:0.08em;text-transform:uppercase;color:var(--on-navy-muted);margin-bottom:4px}
+footer .footer-col a,footer .footer-col span{font-size:13.5px;color:var(--on-navy-muted)}
+footer .footer-col a:hover{color:var(--on-navy)}
+.footer-bottom{padding-top:32px;border-top:1px solid rgba(255,255,255,0.14);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+footer .footer-bottom span,footer .footer-bottom a{font-size:12.5px;color:var(--on-navy-muted)}
+footer .footer-bottom a:hover{color:var(--on-navy)}
+.back-to-top{font-size:12.5px;color:var(--on-navy-muted)}
+.back-to-top:hover{color:var(--on-navy)}
+@media (max-width:800px){.footer-main{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-main{grid-template-columns:1fr}}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity 0.8s var(--ease-calm),transform 0.8s var(--ease-calm)}
+.reveal.is-visible{opacity:1;transform:translateY(0)}
+.no-js .reveal{opacity:1;transform:none}
+.no-js .mission-text .word{opacity:1;filter:none}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.hero-scroll::after{animation:none}.reveal{opacity:1;transform:none;transition:none}.mission-text .word{opacity:1;filter:none;transition:none}.card,.btn,.nav{transition:none}.cmdk-overlay,.cmdk-panel{transition:none !important}.showreel-still{transform:none !important}}
+@view-transition{navigation:auto}
+@media (prefers-reduced-motion: reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none !important}}
+</style>
+<link rel="stylesheet" href="assets/css/dinort.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"DINORT Group","url":"https://dinortgroup.com/","logo":"https://dinortgroup.com/icon-512.png","email":"hello@dinortgroup.com","address":{"@type":"PostalAddress","addressLocality":"Kigali","addressCountry":"RW"}}</script>
+</head>
+<body>
+<div class="scroll-progress" id="scroll-progress"></div>
+<a class="skip-link" href="#main">Skip to content</a>
+<nav class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="nav-logo" href="index.html" aria-label="DINORT Group home"><img class="brand-logo" src="assets/brand/dinort-group-logo.png" width="72" height="50" alt="DINORT Group"></a>
+    <button type="button" class="cmdk-trigger" id="cmdk-trigger" aria-label="Search pages">Search <span class="cmdk-kbd">⌘K</span></button>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+    <label for="nav-toggle" class="nav-toggle-btn" aria-label="Toggle menu">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><line x1="2" y1="5" x2="18" y2="5"/><line x1="2" y1="10" x2="18" y2="10"/><line x1="2" y1="15" x2="18" y2="15"/></svg>
+    </label>
+    <ul class="nav-links">
+      <li><a href="about.html">About</a></li>
+      <li><a href="work.html">Work</a></li>
+      <li><a href="partner.html">Partner</a></li>
+    </ul>
+  </div>
+</nav>
+<div class="cmdk-overlay" id="cmdk-overlay" role="dialog" aria-modal="true" aria-label="Quick navigation" hidden>
+  <div class="cmdk-panel">
+    <input type="text" class="cmdk-input" id="cmdk-input" placeholder="Jump to a page…" autocomplete="off">
+    <ul class="cmdk-list" id="cmdk-list"></ul>
+  </div>
+</div>
+<main id="main">
+
+<header class="hero">
+  <span class="hero-eyebrow">Creative Technology Institution</span>
+  <h1 class="hero-logo"><img src="assets/brand/dinort-group-logo.png" width="340" height="237" alt="DINORT Group"></h1>
+  <p class="hero-tag">Founded in Kigali. Built for the world.</p>
+  <div class="hero-scroll" aria-hidden="true"></div>
+</header>
+<section class="mission">
+  <div class="wrap">
+    <p class="mission-text" id="mission-text">We help build the future through creativity, technology, and knowledge.</p>
+  </div>
+</section>
+<section class="showreel" aria-labelledby="showreel-heading" data-media-slot="home.showreel">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Craft in motion</span>
+      <h2 id="showreel-heading">One studio. Every frame.</h2>
+      <p class="section-sub">Film, animation, interactive, and spatial work, produced under one roof, on one shared asset library, to one standard of finish.</p>
+    </div>
+    <div class="showreel-slot reveal">
+      <div class="showreel-still" id="showreel-still">
+        <video id="showreel-video" controls playsinline preload="none" poster="assets/media/showreel/poster.jpg" width="1280" height="720" aria-describedby="showreel-note">
+          <source src="assets/media/showreel/dinort-showreel-720.mp4" data-small="assets/media/showreel/dinort-showreel-480.mp4" type="video/mp4">
+          Your browser cannot play this video. <a href="assets/media/showreel/dinort-showreel-720.mp4">Download the showreel (MP4, 8 MB)</a>.
+        </video>
+      </div>
+    </div>
+    <ul class="reel-chapters" aria-label="Showreel chapters">
+    <li><button type="button" data-seek="0">Intro</button></li>
+    <li><button type="button" data-seek="4.0">Film &amp; Animation</button></li>
+    <li><button type="button" data-seek="22.2">Animation &amp; 3D</button></li>
+    <li><button type="button" data-seek="31.0">Architecture</button></li>
+    <li><button type="button" data-seek="39.2">AI &amp; Software</button></li>
+    <li><button type="button" data-seek="56.5">Close</button></li>
+    </ul>
+    <p class="showreel-note" id="showreel-note">About a minute, silent. A short reel of DINORT work across film, animation, 3D, architecture and software.</p>
+    <details class="reel-text">
+      <summary>Read a text description of the showreel</summary>
+      <ol>
+    <li><strong>0:00 Intro.</strong> The DINORT Group logo appears in white on navy, followed by a title sequence: DINORT Group, Innovate, Design, Develop.</li>
+    <li><strong>0:04 Film &amp; Animation.</strong> A Stories in Motion title card, a film frame that becomes a silhouette and a sound waveform, then a stage where a drawn figure turns into a waveform.</li>
+    <li><strong>0:22 Animation &amp; 3D.</strong> A 3D printer builds a faceted white form, then white blocks assemble around the line Turn ideas into reality.</li>
+    <li><strong>0:31 Architecture.</strong> A wireframe plan becomes a glass-fronted building model that turns on a navy base.</li>
+    <li><strong>0:39 AI &amp; Software.</strong> Web, mobile and dashboard screens under the line Built for what is next, layered data dashboards, and smart devices linked by lines of light.</li>
+    <li><strong>0:56 Close.</strong> The end card: logo, the line Creative vision. Intelligent technology., contact numbers and the Kigali address.</li>
+      </ol>
+    </details>
+  </div>
+</section>
+<section class="selected-work" aria-labelledby="selected-work-heading" data-media-slot="home.selected-work">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="work-row">
+        <div class="section-head" style="margin-bottom:0">
+          <span class="eyebrow">Selected work</span>
+          <h2 id="selected-work-heading" style="margin-bottom:12px">Selected work.</h2>
+          <p class="section-sub">Films and visuals made by DINORT across our disciplines. Client work will be added here when we have permission to show it.</p>
+        </div>
+        <a class="work-link" href="work.html">View all work →</a>
+      </div>
+    </div>
+    <div style="margin-top:48px">
+    <!-- BUILD:work featured=true limit=3 -->
+<ul class="film-grid" data-film-grid>
+    <li class="film-item" data-category="brand">
+      <a class="film-card" href="assets/media/clips/dinort-title-sequence.mp4" aria-label="Play DINORT Group title sequence, 0:02" data-video="assets/media/clips/dinort-title-sequence.mp4" data-title="DINORT Group title sequence" data-desc="An animated title sequence for DINORT Group, built around the line Innovate, Design, Develop." data-kind="" data-category-label="Brand">
+        <span class="film-thumb">
+          <img src="assets/media/clips/dinort-title-sequence.webp" alt="Navy frame with the words DINORT GROUP, Innovate, Design, Develop, and a burst of white shards behind the title." width="1280" height="720" loading="lazy" decoding="async">
+          <span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" focusable="false"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+          <span class="film-duration" aria-hidden="true">0:02</span>
+        </span>
+        <span class="film-meta">
+          <span class="film-cat">Brand</span>
+          <span class="film-title">DINORT Group title sequence</span>
+          <span class="film-desc">An animated title sequence for DINORT Group, built around the line Innovate, Design, Develop.</span>
+        </span>
+      </a>
+    </li>
+    <li class="film-item" data-category="film">
+      <a class="film-card" href="assets/media/clips/stories-in-motion.mp4" aria-label="Play Stories in Motion, 0:04" data-video="assets/media/clips/stories-in-motion.mp4" data-title="Stories in Motion" data-desc="Title animation for the Media and Entertainment division: film and cinematic video." data-kind="" data-category-label="Film &amp; Animation">
+        <span class="film-thumb">
+          <img src="assets/media/clips/stories-in-motion.webp" alt="A white frame outline opens around the words Stories in Motion, with the label Media and Entertainment beside it." width="1280" height="720" loading="lazy" decoding="async">
+          <span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" focusable="false"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+          <span class="film-duration" aria-hidden="true">0:04</span>
+        </span>
+        <span class="film-meta">
+          <span class="film-cat">Film &amp; Animation</span>
+          <span class="film-title">Stories in Motion</span>
+          <span class="film-desc">Title animation for the Media and Entertainment division: film and cinematic video.</span>
+        </span>
+      </a>
+    </li>
+    <li class="film-item" data-category="film">
+      <a class="film-card" href="assets/media/clips/stage-and-signal.mp4" aria-label="Play Stage and signal, 0:10" data-video="assets/media/clips/stage-and-signal.mp4" data-title="Stage and signal" data-desc="A stage environment where a drawn figure turns into a sound waveform, ending in a full auditorium." data-kind="" data-category-label="Film &amp; Animation">
+        <span class="film-thumb">
+          <img src="assets/media/clips/stage-and-signal.webp" alt="A bright white stage with a navy back wall, a line drawing of a figure, a white waveform, and a wide view of a theatre with seats." width="1280" height="720" loading="lazy" decoding="async">
+          <span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" focusable="false"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+          <span class="film-duration" aria-hidden="true">0:10</span>
+        </span>
+        <span class="film-meta">
+          <span class="film-cat">Film &amp; Animation</span>
+          <span class="film-title">Stage and signal</span>
+          <span class="film-desc">A stage environment where a drawn figure turns into a sound waveform, ending in a full auditorium.</span>
+        </span>
+      </a>
+    </li>
+</ul>
+<!-- /BUILD:work -->
+    </div>
+  </div>
+</section>
+<section id="disciplines" aria-labelledby="disciplines-heading">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">What we do</span>
+      <h2 id="disciplines-heading">Many disciplines, one standard of craft.</h2>
+      <p class="section-sub">Every discipline draws on the same core: shared systems, shared research, one bar for quality.</p>
+    </div>
+    <div class="grid reveal">
+      <a class="card" href="studios.html"><div class="card-name">Film &amp; Animation</div><p class="card-desc">Cinematic production, animation, motion graphics, VFX, and virtual production: story, image, and motion built to last.</p></a>
+      <a class="card" href="interactive.html"><div class="card-name">Interactive Experiences</div><p class="card-desc">Games and interactive experiences. Worlds people want to stay in, built on systems that scale.</p></a>
+      <a class="card" href="ai-software.html"><div class="card-name">AI &amp; Software</div><p class="card-desc">Intelligent systems, websites, and platforms. Technology that works quietly, so people do not have to think about it.</p></a>
+      <a class="card" href="architecture.html"><div class="card-name">Architecture &amp; 3D Visualization</div><p class="card-desc">Spatial design, 3D models, renders, and walkthroughs: see a space before it exists.</p></a>
+      <a class="card" href="academy.html"><div class="card-name">Academy &amp; Training</div><p class="card-desc">Filmmaking and creative-technology education. The next generation of builders, learning by building.</p></a>
+      <a class="card" href="research.html"><div class="card-name">Research</div><p class="card-desc">The habit underneath every discipline. Understanding, before building anything.</p></a>
+    </div>
+  </div>
+</section>
+<section id="philosophy" class="philosophy">
+  <div class="wrap">
+    <p class="philosophy-lede reveal">Silence creates power.</p>
+    <div class="philosophy-lines">
+      <p class="reveal">We remove until nothing unnecessary remains.</p>
+      <p class="reveal">Every animation explains something. Nothing moves without a reason.</p>
+      <p class="reveal">Beauty, here, means clarity, not decoration.</p>
+    </div>
+  </div>
+</section>
+<section aria-labelledby="process-heading">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">How we build</span>
+      <h2 id="process-heading">A short, repeatable cycle.</h2>
+    </div>
+    <div class="process reveal">
+      <div class="process-step"><span class="process-index">01 · Research</span><div class="process-name">Understand first</div><p class="process-desc">We study the problem before touching a solution.</p></div>
+      <div class="process-step"><span class="process-index">02 · Prototype</span><div class="process-name">Test it cheap</div><p class="process-desc">Ideas get tested fast, before they are expensive to change.</p></div>
+      <div class="process-step"><span class="process-index">03 · Build</span><div class="process-name">Execute with care</div><p class="process-desc">No shortcuts once we commit. Quality is not optional.</p></div>
+      <div class="process-step"><span class="process-index">04 · Learn</span><div class="process-name">Feed it forward</div><p class="process-desc">What one project learns, the next one starts with.</p></div>
+    </div>
+  </div>
+</section>
+<section id="partner" class="partner" aria-labelledby="partner-heading">
+  <div class="wrap partner-inner">
+    <div class="reveal">
+      <span class="eyebrow">Partner with us</span>
+      <h2 id="partner-heading">Building something that needs a partner, not just a vendor?</h2>
+      <p class="section-sub" style="margin:0 auto;">Tell us what you are building. We will tell you honestly whether we are the right fit.</p>
+      <a class="btn" href="partner.html">Start a conversation <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap footer-main">
+    <div><img class="footer-logo" src="assets/brand/dinort-group-logo-white.png" width="120" height="84" alt="DINORT Group"><p class="footer-tagline">A creative technology institution, founded in Kigali.</p></div>
+    <div class="footer-col"><span class="footer-col-title">Work</span><a href="work.html">Portfolio</a><a href="studios.html">Film &amp; Animation</a><a href="interactive.html">Interactive</a><a href="ai-software.html">AI &amp; Software</a><a href="architecture.html">Architecture &amp; 3D</a></div>
+    <div class="footer-col"><span class="footer-col-title">More</span><a href="about.html">About</a><a href="academy.html">Academy</a><a href="research.html">Research</a><a href="partner.html">Partner</a></div>
+    <div class="footer-col"><span class="footer-col-title">Contact</span><a href="mailto:hello@dinortgroup.com">hello@dinortgroup.com</a><span>Kigali, Rwanda</span></div>
+  </div>
+  <div class="wrap footer-bottom">
+    <div class="footer-bottom-left"><span>© 2026 DINORT Group</span><a href="privacy.html">Privacy</a></div>
+    <a class="back-to-top" href="#">Back to top ↑</a>
+  </div>
+</footer>
+
+<script>
+(function(){var nav=document.getElementById('nav');if(!nav)return;var f=function(){window.scrollY>24?nav.classList.add('is-scrolled'):nav.classList.remove('is-scrolled')};window.addEventListener('scroll',f,{passive:true});f();})();
+(function(){var b=document.getElementById('scroll-progress');if(!b)return;var u=function(){var e=document.documentElement,h=e.scrollHeight-e.clientHeight;b.style.width=(h>0?((e.scrollTop||document.body.scrollTop)/h*100):0)+'%'};window.addEventListener('scroll',u,{passive:true});u();})();
+(function(){
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var t=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('is-visible');if(x.target.classList.contains('grid')&&!reduced){var c=x.target.querySelectorAll('.card');for(var i=0;i<c.length;i++){c[i].style.transitionDelay=(i*0.07)+'s'}setTimeout(function(){for(var j=0;j<c.length;j++){c[j].style.transitionDelay=''}},c.length*70+650)}}})},{threshold:0.15});for(var k=0;k<t.length;k++){io.observe(t[k])}}else{for(var m=0;m<t.length;m++){t[m].classList.add('is-visible')}}
+  var me=document.getElementById('mission-text');
+  if(me){var s="We help build the future through creativity, technology, and knowledge.",a=["creativity,","technology,","knowledge."];
+    me.innerHTML=s.split(' ').map(function(w){return '<span class="word'+(a.indexOf(w)>-1?' accent-word':'')+'">'+w+'</span>'}).join(' ');
+    var wt=document.querySelectorAll('.mission-text .word');
+    if('IntersectionObserver' in window){var wio=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){var i=Array.prototype.indexOf.call(wt,x.target);setTimeout(function(){x.target.classList.add('is-lit')},reduced?0:i*40)}})},{threshold:0.6});for(var n=0;n<wt.length;n++){wio.observe(wt[n])}}else{for(var p=0;p<wt.length;p++){wt[p].classList.add('is-lit')}}}
+})();
+(function(){
+  var still=document.getElementById('showreel-still');
+  if(!still)return;
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var coarse=window.matchMedia('(pointer: coarse)').matches;
+  if(reduced||coarse)return;
+  if(!('IntersectionObserver' in window)||typeof requestAnimationFrame==='undefined')return;
+  var ticking=false;
+  function update(){ticking=false;var r=still.getBoundingClientRect();var vh=window.innerHeight||1;if(r.top>=vh||r.bottom<=0)return;var p=Math.max(0,Math.min(1,(vh-r.top)/(vh+r.height)));still.style.transform='scale('+(1+0.04*p)+')'}
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(update)}},{passive:true});
+  update();
+})();
+</script>
+<script>
+(function(){
+  var pages=[{name:'Home',desc:'Creative Technology Institution',href:'index.html'},{name:'About',desc:'Vision, values, why institution',href:'about.html'},{name:'Work',desc:'Portfolio of published DINORT projects',href:'work.html'},{name:'Film & Animation',desc:'Studios: cinematic production and virtual production',href:'studios.html'},{name:'Interactive Experiences',desc:'Games and interactive work',href:'interactive.html'},{name:'AI & Software',desc:'Websites, apps, platforms',href:'ai-software.html'},{name:'Architecture & 3D',desc:'Visualization and walkthroughs',href:'architecture.html'},{name:'Academy & Training',desc:'Education and workshops',href:'academy.html'},{name:'Research',desc:'Testing before promising',href:'research.html'},{name:'Partner',desc:'Tell us what you are building',href:'partner.html'}];
+  var o=document.getElementById('cmdk-overlay'),ip=document.getElementById('cmdk-input'),l=document.getElementById('cmdk-list'),tg=document.getElementById('cmdk-trigger');
+  if(!o||!ip||!l)return;var ai=0,f=pages.slice();
+  function r(){l.innerHTML='';if(f.length===0){var e=document.createElement('li');e.className='cmdk-empty';e.textContent='No pages match.';l.appendChild(e);return}f.forEach(function(p,i){var li=document.createElement('li');li.className='cmdk-item'+(i===ai?' is-active':'');var n=document.createElement('span');n.className='cmdk-item-name';n.textContent=p.name;var d=document.createElement('span');d.className='cmdk-item-desc';d.textContent=p.desc;li.appendChild(n);li.appendChild(d);li.addEventListener('mouseenter',function(){ai=i;r()});li.addEventListener('click',function(){window.location.href=p.href});l.appendChild(li)})}
+  function op(){o.hidden=false;ip.value='';f=pages.slice();ai=0;r();requestAnimationFrame(function(){requestAnimationFrame(function(){o.classList.add('is-open')})});setTimeout(function(){ip.focus()},60)}
+  function cl(){o.classList.remove('is-open');setTimeout(function(){o.hidden=true},200);if(tg)tg.focus()}
+  if(tg)tg.addEventListener('click',op);
+  document.addEventListener('keydown',function(e){var k=e.key?e.key.toLowerCase():'';if((e.metaKey||e.ctrlKey)&&k==='k'){e.preventDefault();o.hidden?op():cl();return}if(o.hidden)return;if(e.key==='Escape'){cl()}else if(e.key==='Tab'){e.preventDefault();ip.focus()}else if(e.key==='ArrowDown'){e.preventDefault();ai=Math.min(ai+1,f.length-1);r()}else if(e.key==='ArrowUp'){e.preventDefault();ai=Math.max(ai-1,0);r()}else if(e.key==='Enter'){if(f[ai])window.location.href=f[ai].href}});
+  ip.addEventListener('input',function(){var q=ip.value.toLowerCase();f=pages.filter(function(p){return p.name.toLowerCase().indexOf(q)>-1||p.desc.toLowerCase().indexOf(q)>-1});ai=0;r()});
+  o.addEventListener('click',function(e){if(e.target===o)cl()});
+})();
+</script>
+<script src="assets/js/dinort.js" defer></script>
+</body>
+</html>

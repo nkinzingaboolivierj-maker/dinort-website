@@ -1,0 +1,134 @@
+/* DINORT shared styles. Loaded after each page's inline CSS, so rules here win.
+   Colors come from the --navy / --canvas tokens already defined in each page's :root. */
+
+.visually-hidden{position:absolute !important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ---- Logo ------------------------------------------------------------- */
+.brand-logo{display:block;height:50px;width:auto}
+.nav{padding:12px 0}
+.footer-logo{display:block;height:84px;width:auto;margin-bottom:4px}
+
+/* ---- No horizontal rules or underlines between text ------------------- */
+.nav,.nav.is-scrolled{border-bottom:0}
+.nav.is-scrolled,.nav--solid{box-shadow:0 12px 32px -22px rgba(4,21,40,0.35)}
+.nav-links a::after{display:none}
+.nav-links a:hover,.nav-links a.is-current{color:var(--navy)}
+@media (max-width:640px){
+  .nav-links{border-top:0;border-bottom:0;box-shadow:0 18px 32px -22px rgba(4,21,40,0.35)}
+  .nav-links li,.nav-links li:first-child{border-top:0}
+}
+.cmdk-input{border-bottom:0;background:var(--canvas-soft)}
+.footer-bottom{border-top:0}
+.process-step{border-top:0;padding-top:0}
+.process-index{display:inline-block;background:var(--accent-dim);border-radius:999px;padding:4px 12px}
+.showreel-slot{border:0;border-radius:12px}
+.showreel-note{border-top:0}
+.grid{gap:16px;background:none;border:0;border-radius:0;overflow:visible}
+.grid .card{background:var(--canvas-soft);border-radius:12px}
+.grid .card:hover{background:var(--accent-dim)}
+.cap-list{gap:16px;background:none;border:0;border-radius:0;overflow:visible}
+.cap-list .cap{background:var(--canvas-soft);border-radius:12px}
+.hero-scroll{display:none}
+
+/* ---- Home hero --------------------------------------------------------- */
+.hero-eyebrow{margin-bottom:8px}
+.hero-logo{margin:0;line-height:0}
+.hero-logo img{width:clamp(220px,30vw,340px);height:auto;margin:0 auto}
+.hero-tag{margin-top:24px}
+
+/* ---- Showreel ---------------------------------------------------------- */
+.showreel-still{aspect-ratio:16/9;background:var(--navy-deep);display:block}
+.showreel-still video{width:100%;height:100%;object-fit:contain;background:var(--navy-deep);display:block}
+.reel-chapters{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:20px 0 4px}
+.reel-chapters button{font:inherit;font-size:13px;color:var(--on-navy);background:rgba(255,255,255,0.10);border:0;border-radius:999px;padding:8px 16px;cursor:pointer;transition:background 250ms var(--ease-calm),color 250ms var(--ease-calm)}
+.reel-chapters button:hover{background:rgba(255,255,255,0.2)}
+.reel-chapters button[aria-current="true"]{background:#fff;color:var(--navy)}
+.reel-chapters button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.showreel-note{padding:12px 0 0;max-width:720px}
+.reel-text{margin-top:12px;color:var(--on-navy-muted);font-size:13px;max-width:720px}
+.reel-text summary{cursor:pointer;color:var(--on-navy)}
+.reel-text summary:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.reel-text ol{margin:12px 0 0 20px}
+.reel-text li{margin-bottom:6px}
+
+/* ---- Work / film cards ------------------------------------------------- */
+.film-filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 32px}
+.film-filter{font:inherit;font-size:13.5px;color:var(--navy);background:var(--canvas-soft);border:0;border-radius:999px;padding:9px 18px;cursor:pointer;transition:background 250ms var(--ease-calm),color 250ms var(--ease-calm)}
+.film-filter:hover{background:var(--accent-dim)}
+.film-filter[aria-pressed="true"]{background:var(--navy);color:#fff}
+.film-grid{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:0;padding:0}
+@media (max-width:980px){.film-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.film-grid{grid-template-columns:1fr}}
+.film-grid:has(> .film-item:only-child){grid-template-columns:minmax(0,560px)}
+.film-item[hidden]{display:none}
+.film-card{display:flex;flex-direction:column;height:100%;background:var(--canvas-soft);border-radius:12px;overflow:hidden;color:inherit;text-decoration:none;transition:transform 400ms var(--ease-calm),background 400ms var(--ease-calm)}
+.selected-work .film-card{background:var(--canvas)}
+.film-card:hover{transform:translateY(-3px)}
+.film-card:focus-visible{outline:2px solid var(--navy);outline-offset:4px}
+.film-thumb{position:relative;display:block;aspect-ratio:16/9;background:var(--navy-deep);overflow:hidden}
+.film-thumb img{width:100%;height:100%;object-fit:cover;transition:transform 700ms var(--ease-calm)}
+.film-card:hover .film-thumb img{transform:scale(1.03)}
+.film-play{position:absolute;left:16px;bottom:16px;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--navy);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px -8px rgba(4,21,40,0.5)}
+.film-play svg{margin-left:2px}
+.film-duration{position:absolute;right:12px;bottom:14px;font-size:12px;font-weight:600;color:#fff;background:rgba(4,21,40,0.72);border-radius:999px;padding:3px 10px}
+.film-meta{display:flex;flex-direction:column;gap:6px;padding:20px 22px 24px}
+.film-cat{font-size:11.5px;letter-spacing:0.14em;text-transform:uppercase;color:var(--navy-soft)}
+.film-title{font-weight:600;font-size:18px;line-height:1.3}
+.film-desc{font-size:14px;line-height:1.55;color:var(--text-secondary)}
+.film-kind{margin-top:4px;font-size:12px;color:var(--text-tertiary)}
+.film-empty{color:var(--text-secondary)}
+.media-section{padding-top:0}
+.media-section .film-head{margin-bottom:32px;max-width:640px}
+.media-section .film-head p{color:var(--text-secondary);font-size:16px}
+
+/* ---- Player dialog ----------------------------------------------------- */
+.film-dialog{border:0;padding:0;background:transparent;width:min(1080px,94vw);max-width:none;max-height:92vh;margin:auto;overflow:visible}
+.film-dialog::backdrop{background:rgba(4,21,40,0.82)}
+.film-dialog-box{background:var(--navy);color:#fff;border-radius:12px;overflow:hidden}
+.film-dialog video{width:100%;aspect-ratio:16/9;background:var(--navy-deep);display:block}
+.film-dialog-info{padding:20px 24px 24px;display:flex;flex-direction:column;gap:6px}
+.film-dialog-cat{font-size:11.5px;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.62)}
+.film-dialog-title{font-family:var(--font-display);font-weight:500;font-size:24px;margin:0}
+.film-dialog-desc{font-size:14.5px;line-height:1.6;color:rgba(255,255,255,0.78);max-width:680px}
+.film-dialog-kind{font-size:12.5px;color:rgba(255,255,255,0.55)}
+.film-dialog-close{position:absolute;top:-48px;right:0;font:inherit;font-size:14px;color:#fff;background:rgba(255,255,255,0.14);border:0;border-radius:999px;padding:8px 18px;cursor:pointer}
+.film-dialog-close:hover{background:rgba(255,255,255,0.26)}
+.film-dialog-close:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media (max-width:620px){.film-dialog-close{top:-44px}}
+
+@media (prefers-reduced-motion: reduce){
+  .film-card,.film-thumb img,.film-filter,.reel-chapters button{transition:none}
+  .film-card:hover{transform:none}
+  .film-card:hover .film-thumb img{transform:none}
+}
+
+/* ---- Typography -------------------------------------------------------
+   Montserrat for headings, buttons and titles (its letterforms sit close to the
+   DINORT wordmark). Inter for reading text. Both load from Google Fonts with
+   system fallbacks, so the page is readable before they arrive. */
+:root{
+  --font-display:'Montserrat','Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  --font-body:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+}
+html{-webkit-text-size-adjust:100%;text-rendering:optimizeLegibility}
+body{font-family:var(--font-body);line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-kerning:normal}
+p,li{text-wrap:pretty}
+h1,h2,h3,h4{font-family:var(--font-display);font-weight:600;letter-spacing:-0.02em;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(30px,4.8vw,50px);line-height:1.1;letter-spacing:-0.025em}
+h2{font-size:clamp(24px,3vw,34px)}
+article h2{font-size:20px;margin:48px 0 12px}
+h2.cta-h,.work-empty h2{font-size:clamp(22px,2.6vw,30px)}
+.mission-text{font-weight:500;font-size:clamp(20px,3.2vw,34px);line-height:1.5;letter-spacing:-0.01em}
+.philosophy-lede{font-weight:600;font-size:clamp(24px,3.8vw,40px);line-height:1.25}
+.page-lede,.section-sub,.hero-tag{line-height:1.65}
+.eyebrow{font-weight:600;font-size:11.5px;letter-spacing:0.18em}
+.card-name,.cap-name,.process-name,.film-title,.footer-col-title{font-family:var(--font-display)}
+.card-name,.cap-name,.process-name{font-weight:600;letter-spacing:-0.005em}
+.film-title{font-size:17px;font-weight:600;letter-spacing:-0.005em}
+.film-dialog-title{font-weight:600;font-size:22px;letter-spacing:-0.01em}
+.nav-links a{font-family:var(--font-display);font-weight:500;letter-spacing:0.01em}
+.btn,.submit-btn,.film-filter,.reel-chapters button,.film-dialog-close{font-family:var(--font-display);font-weight:600;letter-spacing:0.01em}
+.btn,.submit-btn{font-size:13.5px}
+.film-filter{font-size:12.5px}
+.reel-chapters button{font-size:12px}
+.film-desc,.film-head p{line-height:1.65}

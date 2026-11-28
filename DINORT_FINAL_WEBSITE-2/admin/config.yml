@@ -1,0 +1,56 @@
+# Decap CMS (formerly Netlify CMS) for DINORT work.
+# Real login is handled by Netlify Identity + Git Gateway. See docs/PORTFOLIO_ADMIN_SETUP.md.
+# Editors change content/work.json; the Netlify build then runs scripts/build.mjs to regenerate the pages.
+backend:
+  name: git-gateway
+  branch: main
+
+publish_mode: editorial_workflow   # Draft, In review, Ready. Nothing goes live until "Publish".
+media_folder: assets/media/clips
+public_folder: assets/media/clips
+
+collections:
+  - name: site
+    label: Site content
+    files:
+      - name: work
+        label: Work (concept films and projects)
+        file: content/work.json
+        format: json
+        fields:
+          - label: Discipline names
+            name: categories
+            widget: object
+            hint: Names shown on the site. Do not change the keys.
+            fields:
+              - { label: Film, name: film, widget: string }
+              - { label: Animation and 3D, name: animation-3d, widget: string }
+              - { label: Architecture, name: architecture, widget: string }
+              - { label: AI and Software, name: ai-software, widget: string }
+              - { label: Brand, name: brand, widget: string }
+          - label: Entries
+            name: entries
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { label: Slug, name: slug, widget: string, pattern: ["^[a-z0-9-]+$", "Lowercase letters, digits and hyphens only"], hint: Unique id, for example my-new-film }
+              - { label: Title, name: title, widget: string }
+              - label: Discipline
+                name: category
+                widget: select
+                options:
+                  - { label: Film and Animation, value: film }
+                  - { label: Animation and 3D, value: animation-3d }
+                  - { label: Architecture, value: architecture }
+                  - { label: AI and Software, value: ai-software }
+                  - { label: Brand, value: brand }
+              - { label: Small line under the description (optional), name: kind, widget: string, default: "", required: false, hint: Leave empty for none. For example Client project. Do not describe work as client work unless it is. }
+              - { label: Description, name: description, widget: text }
+              - { label: Picture description (alt text for the poster), name: alt, widget: string }
+              - { label: Video file (MP4 or WebM, 1280x720, under 25 MB), name: video, widget: file, media_library: { config: { max_file_size: 26214400 } } }
+              - { label: Poster image (WebP or JPG, 1280x720), name: poster, widget: image }
+              - { label: Duration in seconds, name: duration, widget: number, value_type: int, min: 1 }
+              - { label: Show on the home page, name: featured, widget: boolean, default: false }
+              - { label: Published, name: published, widget: boolean, default: false, hint: Off hides the entry from the public site. }
+              - { label: Order, name: order, widget: number, value_type: int, default: 99 }
+              - { label: Rights note, name: rights, widget: text, hint: Who owns this and what we are allowed to show. }
