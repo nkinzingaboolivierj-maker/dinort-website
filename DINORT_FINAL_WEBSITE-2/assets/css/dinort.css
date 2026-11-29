@@ -132,3 +132,40 @@ h2.cta-h,.work-empty h2{font-size:clamp(22px,2.6vw,30px)}
 .film-filter{font-size:12.5px}
 .reel-chapters button{font-size:12px}
 .film-desc,.film-head p{line-height:1.65}
+
+
+/* ---- DINORT approved dark-navy / white system ------------------------- */
+:root{
+  color-scheme:dark;
+  --canvas:#06152A;
+  --canvas-soft:#0B2038;
+  --navy:#06152A;
+  --navy-deep:#020B16;
+  --navy-soft:#FFFFFF;
+  --text-primary:#FFFFFF;
+  --text-secondary:rgba(255,255,255,.76);
+  --text-tertiary:rgba(255,255,255,.56);
+  --hairline:rgba(255,255,255,.14);
+  --hairline-strong:rgba(255,255,255,.28);
+  --accent-dim:rgba(255,255,255,.08);
+  --accent-soft:rgba(255,255,255,.42);
+  --on-navy:#FFFFFF;
+  --on-navy-muted:rgba(255,255,255,.68);
+}
+body{background:var(--canvas);color:var(--text-primary)}
+:focus-visible{outline-color:#FFFFFF}
+.scroll-progress{background:#FFFFFF}
+.nav.is-scrolled,.nav--solid{background:rgba(6,21,42,.88);border-color:var(--hairline);box-shadow:0 12px 32px -22px rgba(0,0,0,.65)}
+@media(max-width:640px){.nav-links{background:rgba(6,21,42,.98);border-color:var(--hairline)}}
+.cmdk-panel{background:#0B2038;border-color:var(--hairline-strong)}
+.cmdk-input{background:#06152A;color:#FFFFFF}
+.cmdk-item.is-active{background:rgba(255,255,255,.1)}
+.film-filter{background:#FFFFFF;color:#06152A}
+.film-filter:hover,.film-filter[aria-pressed="true"]{background:#DCE4ED;color:#06152A}
+.grid .card,.cap-list .cap,.film-card{background:#0B2038;color:#FFFFFF}
+.grid .card:hover,.film-card:hover{background:#102A47}
+.selected-work{background:#081A30}
+.film-card:focus-visible{outline-color:#FFFFFF}
+footer{background:#020B16}
+a{transition-color:color 180ms ease}
+@media(prefers-reduced-motion:reduce){a{transition:none}}
