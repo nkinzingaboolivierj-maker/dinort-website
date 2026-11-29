@@ -17,8 +17,8 @@
       "video": "assets/media/clips/dinort-title-sequence.mp4",
       "poster": "assets/media/clips/dinort-title-sequence.webp",
       "duration": 2.4,
-      "featured": true,
-      "published": true,
+      "featured": false,
+      "published": false,
       "order": 1,
       "rights": "DINORT supplied. Made with AI video tools from DINORT brand prompts. Not a client project. Kept internal, not shown on the site."
     },
@@ -32,8 +32,8 @@
       "video": "assets/media/clips/stories-in-motion.mp4",
       "poster": "assets/media/clips/stories-in-motion.webp",
       "duration": 4.2,
-      "featured": true,
-      "published": true,
+      "featured": false,
+      "published": false,
       "order": 2,
       "rights": "DINORT supplied. Made with AI video tools from DINORT brand prompts. Not a client project. Kept internal, not shown on the site."
     },
@@ -48,7 +48,7 @@
       "poster": "assets/media/clips/film-and-sound.webp",
       "duration": 7.4,
       "featured": false,
-      "published": true,
+      "published": false,
       "order": 3,
       "rights": "DINORT supplied. Made with AI video tools from DINORT brand prompts. Not a client project. Kept internal, not shown on the site."
     },
@@ -62,8 +62,8 @@
       "video": "assets/media/clips/stage-and-signal.mp4",
       "poster": "assets/media/clips/stage-and-signal.webp",
       "duration": 9.6,
-      "featured": true,
-      "published": true,
+      "featured": false,
+      "published": false,
       "order": 4,
       "rights": "DINORT supplied. Made with AI video tools from DINORT brand prompts. Not a client project. Kept internal, not shown on the site."
     },
@@ -77,8 +77,8 @@
       "video": "assets/media/clips/digital-fabrication.mp4",
       "poster": "assets/media/clips/digital-fabrication.webp",
       "duration": 6.6,
-      "featured": true,
-      "published": true,
+      "featured": false,
+      "published": false,
       "order": 5,
       "rights": "DINORT supplied. Made with AI video tools from DINORT brand prompts. Not a client project. Kept internal, not shown on the site."
     },
@@ -93,7 +93,7 @@
       "poster": "assets/media/clips/ideas-into-reality.webp",
       "duration": 2.9,
       "featured": false,
-      "published": true,
+      "published": false,
       "order": 6,
       "rights": "DINORT supplied. Made with AI video tools from DINORT brand prompts. Not a client project. Kept internal, not shown on the site."
     },
@@ -107,8 +107,8 @@
       "video": "assets/media/clips/architecture-concept.mp4",
       "poster": "assets/media/clips/architecture-concept.webp",
       "duration": 8.8,
-      "featured": true,
-      "published": true,
+      "featured": false,
+      "published": false,
       "order": 7,
       "rights": "DINORT supplied. Made with AI video tools from DINORT brand prompts. Not a client project. Kept internal, not shown on the site."
     },
@@ -123,7 +123,7 @@
       "poster": "assets/media/clips/digital-products.webp",
       "duration": 7.6,
       "featured": false,
-      "published": true,
+      "published": false,
       "order": 8,
       "rights": "DINORT supplied. Made with AI video tools from DINORT brand prompts. Not a client project. Kept internal, not shown on the site."
     },
@@ -136,9 +136,9 @@
       "alt": "Three glass-like dashboard panels showing block graphics, bar charts and a line graph in a dark room.",
       "video": "assets/media/clips/data-dashboards.mp4",
       "poster": "assets/media/clips/data-dashboards.webp",
-      "duration": 5.0,
+      "duration": 5,
       "featured": false,
-      "published": true,
+      "published": false,
       "order": 9,
       "rights": "DINORT supplied. Made with AI video tools from DINORT brand prompts. Not a client project. Kept internal, not shown on the site."
     },
@@ -153,7 +153,7 @@
       "poster": "assets/media/clips/connected-devices.webp",
       "duration": 8.6,
       "featured": false,
-      "published": true,
+      "published": false,
       "order": 10,
       "rights": "DINORT supplied. Made with AI video tools from DINORT brand prompts. Not a client project. Kept internal, not shown on the site."
     },
@@ -168,7 +168,7 @@
       "poster": "assets/media/clips/ideas-begin-here.webp",
       "duration": 2.1,
       "featured": false,
-      "published": true,
+      "published": false,
       "order": 11,
       "rights": "DINORT supplied. Made with AI video tools from DINORT brand prompts. Not a client project. Kept internal, not shown on the site."
     },
@@ -181,9 +181,9 @@
       "alt": "White DINORT Group logo on navy with a tagline, two phone numbers and the address Norrsken House, Kigali.",
       "video": "assets/media/clips/brand-end-card.mp4",
       "poster": "assets/media/clips/brand-end-card.webp",
-      "duration": 5.0,
+      "duration": 5,
       "featured": false,
-      "published": true,
+      "published": false,
       "order": 12,
       "rights": "DINORT supplied. Made with AI video tools from DINORT brand prompts. Not a client project. Kept internal, not shown on the site."
     }
