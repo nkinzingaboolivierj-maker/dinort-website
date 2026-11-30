@@ -132,3 +132,90 @@ h2.cta-h,.work-empty h2{font-size:clamp(22px,2.6vw,30px)}
 .film-filter{font-size:12.5px}
 .reel-chapters button{font-size:12px}
 .film-desc,.film-head p{line-height:1.65}
+
+
+/* DINORT cinematic identity — November 2026 */
+:root{
+  --canvas:#06152A;
+  --canvas-soft:#0B2038;
+  --navy:#06152A;
+  --navy-deep:#030B16;
+  --navy-soft:#FFFFFF;
+  --text-primary:#FFFFFF;
+  --text-secondary:rgba(255,255,255,.76);
+  --text-tertiary:rgba(255,255,255,.52);
+  --hairline:rgba(255,255,255,.12);
+  --hairline-strong:rgba(255,255,255,.24);
+  --accent-dim:rgba(255,255,255,.08);
+  --accent-soft:rgba(255,255,255,.44);
+  --on-navy:#FFFFFF;
+  --on-navy-muted:rgba(255,255,255,.68);
+}
+html,body{background:#06152A;color:#fff}
+body{background:linear-gradient(180deg,#06152A 0%,#081A31 54%,#06152A 100%)}
+::selection{background:rgba(255,255,255,.24);color:#fff}
+:focus-visible{outline-color:#fff}
+.nav{background:linear-gradient(180deg,rgba(3,11,22,.82),rgba(3,11,22,0));border:0}
+.nav.is-scrolled,.nav--solid{background:rgba(6,21,42,.92);border:0;box-shadow:0 12px 36px rgba(0,0,0,.2)}
+.nav-links a,.nav-links a:hover,.nav-links a.is-current{color:#fff}
+.nav-toggle-btn{color:#fff}
+@media(max-width:640px){.nav-links{background:rgba(6,21,42,.98);border:0;box-shadow:0 22px 44px rgba(0,0,0,.3)}.nav-links li,.nav-links li:first-child{border:0}.nav-links a{color:#fff}}
+.cmdk-trigger{color:rgba(255,255,255,.8);border-color:rgba(255,255,255,.25)}
+.cmdk-trigger:hover{color:#fff;border-color:#fff}
+.cmdk-kbd{border-color:rgba(255,255,255,.25)}
+.cmdk-overlay{background:rgba(0,5,12,.78)}
+.cmdk-panel{background:#0B2038;border-color:rgba(255,255,255,.16)}
+.cmdk-input{color:#fff;background:#06152A;border-color:rgba(255,255,255,.14)}
+.cmdk-item-name{color:#fff}.cmdk-item-desc,.cmdk-empty{color:rgba(255,255,255,.62)}
+.cmdk-item.is-active{background:rgba(255,255,255,.1)}
+.hero{isolation:isolate;min-height:100svh;padding-top:130px;padding-bottom:120px;overflow:hidden;background:#06152A}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(3,11,22,.82),rgba(3,11,22,.38) 55%,rgba(3,11,22,.72)),url("../media/showreel/poster.jpg") center/cover no-repeat;transform:scale(1.025)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#06152A 0%,rgba(6,21,42,.06) 34%,rgba(6,21,42,.12) 72%,rgba(6,21,42,.45) 100%)}
+.hero-eyebrow,.hero-tag{color:rgba(255,255,255,.78)}
+.hero-logo img{filter:drop-shadow(0 12px 38px rgba(0,0,0,.32))}
+.hero-tag{max-width:620px;font-size:clamp(16px,2vw,21px);letter-spacing:.02em}
+.hero-scroll{background:linear-gradient(to bottom,transparent,rgba(255,255,255,.55))}
+.hero-scroll::after{background:#fff}
+section{background:transparent}
+.mission{min-height:54svh}
+.mission-text{color:#fff}
+.mission-text .accent-word{color:rgba(255,255,255,.68)}
+.eyebrow{color:rgba(255,255,255,.62)}
+h1,h2,h3,h4,.section-head h2,.card-name,.process-name{color:#fff}
+.section-sub,.card-desc,.process-desc,.philosophy-lines p{color:rgba(255,255,255,.72)}
+.showreel{background:#0B2038;color:#fff}
+.showreel .eyebrow,.showreel .section-sub{color:rgba(255,255,255,.68)}
+.showreel-still{background:#030B16}
+.showreel-slot{background:#030B16;box-shadow:0 30px 80px rgba(0,0,0,.24)}
+.showreel-note,.reel-text{color:rgba(255,255,255,.62)}
+.reel-chapters button{color:#fff;background:rgba(255,255,255,.1)}
+.reel-chapters button:hover{background:rgba(255,255,255,.2)}
+.reel-chapters button[aria-current=true]{background:#fff;color:#06152A}
+.selected-work{background:#06152A}
+.work-link{color:rgba(255,255,255,.8)}
+.work-link:hover{color:#fff}
+.film-card,.grid .card,.cap-list .cap{background:#0B2038;color:#fff}
+.film-card:hover,.grid .card:hover{background:#102944}
+.film-title,.film-cat,.film-desc,.film-kind{color:#fff}
+.film-desc,.film-kind{color:rgba(255,255,255,.68)}
+.film-filter{color:#fff;background:#0B2038}
+.film-filter:hover{background:#17334F}
+.film-filter[aria-pressed=true]{background:#fff;color:#06152A}
+.film-dialog-box{background:#0B2038}
+.philosophy{background:#081A31}
+.philosophy-lede{color:#fff}
+.process-step{border-color:rgba(255,255,255,.2)}
+.process-index{color:#fff;background:rgba(255,255,255,.1)}
+.partner{background:#0B2038}
+.btn,.submit-btn{color:#fff;border-color:rgba(255,255,255,.42);background:transparent}
+.btn:hover,.submit-btn:hover{background:rgba(255,255,255,.1);border-color:#fff}
+input,textarea,select{color:#fff;background:#0B2038;border-color:rgba(255,255,255,.2)}
+input::placeholder,textarea::placeholder{color:rgba(255,255,255,.48)}
+footer{background:#030B16;color:#fff}
+footer::before{background:linear-gradient(to bottom,transparent,#030B16)}
+footer .footer-col a,footer .footer-col span,footer .footer-bottom span,footer .footer-bottom a{color:rgba(255,255,255,.68)}
+footer .footer-col a:hover,footer .footer-bottom a:hover{color:#fff}
+.footer-tagline,.footer-col-title{color:rgba(255,255,255,.62)}
+.back-to-top{color:rgba(255,255,255,.68)}
+@media(max-width:640px){.hero{min-height:88svh;padding-left:22px;padding-right:22px}.hero::before{background-position:58% center}.hero-logo img{width:clamp(205px,68vw,300px)}section{padding:76px 0}}
+@media(prefers-reduced-motion:reduce){.hero::before{transform:none}}
