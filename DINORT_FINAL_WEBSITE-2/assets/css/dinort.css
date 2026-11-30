@@ -272,3 +272,27 @@ footer .footer-col a:hover,footer .footer-bottom a:hover{color:#fff}
 .footer-tagline,.footer-col-title{color:rgba(255,255,255,.65)}
 @media(max-width:640px){.hero{min-height:90svh;padding-top:130px}.hero::before{background-position:58% center}.mission{padding:84px 0;min-height:auto}.selected-work{padding:80px 0}}
 @media(prefers-reduced-motion:reduce){.hero::before{transform:none}}
+
+
+/* Final refinement: quiet navigation and a clean, image-free hero */
+.nav{top:0!important;padding:10px 0!important;background:rgba(6,21,42,.94)!important}
+.nav:before{content:none!important;display:none!important}
+.nav-inner{min-height:58px}
+.nav-links{gap:clamp(18px,3vw,38px)}
+.nav-links a{font-size:13px}
+@media(max-width:700px){
+  .nav{top:0!important}
+  .nav-links{top:100%;background:rgba(6,21,42,.98);padding:12px 24px 22px}
+}
+.hero{background:#06152A}
+.hero::before{
+  background:
+    radial-gradient(ellipse at 50% 42%,rgba(255,255,255,.075) 0%,rgba(255,255,255,.025) 28%,transparent 62%),
+    linear-gradient(145deg,#06152A 0%,#0A1D35 52%,#06152A 100%)!important;
+  background-image:
+    radial-gradient(ellipse at 50% 42%,rgba(255,255,255,.075) 0%,rgba(255,255,255,.025) 28%,transparent 62%),
+    linear-gradient(145deg,#06152A 0%,#0A1D35 52%,#06152A 100%)!important;
+  transform:none!important;
+}
+.hero::after{background:linear-gradient(0deg,#06152A 0%,rgba(6,21,42,.04) 50%,rgba(6,21,42,.16) 100%)!important}
+.hero-logo img{filter:none!important}
