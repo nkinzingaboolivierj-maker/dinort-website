@@ -219,3 +219,56 @@ footer .footer-col a:hover,footer .footer-bottom a:hover{color:#fff}
 .back-to-top{color:rgba(255,255,255,.68)}
 @media(max-width:640px){.hero{min-height:88svh;padding-left:22px;padding-right:22px}.hero::before{background-position:58% center}.hero-logo img{width:clamp(205px,68vw,300px)}section{padding:76px 0}}
 @media(prefers-reduced-motion:reduce){.hero::before{transform:none}}
+
+
+/* Approved DINORT site-wide layout refinement */
+:root{--canvas:#06152A;--canvas-soft:#0B2038;--navy:#06152A;--navy-deep:#030B16;--navy-soft:#FFFFFF;--text-primary:#FFFFFF;--text-secondary:rgba(255,255,255,.76);--text-tertiary:rgba(255,255,255,.54);--hairline:rgba(255,255,255,.13);--hairline-strong:rgba(255,255,255,.26);--accent-dim:rgba(255,255,255,.09);--accent-soft:rgba(255,255,255,.5);--on-navy:#FFFFFF;--on-navy-muted:rgba(255,255,255,.68)}
+html,body{background:#06152A;color:#fff}
+body{background:#06152A}
+.nav{top:32px;padding:10px 0;background:rgba(6,21,42,.94);border:0;box-shadow:0 10px 34px rgba(0,0,0,.16)}
+.nav:before{content:"DINORT GROUP  ·  dinortgroup@gmail.com  ·  +250 789 880 858  ·  +250 799 834 734";position:absolute;left:50%;top:-32px;transform:translateX(-50%);width:100vw;height:32px;display:flex;align-items:center;justify-content:flex-end;padding:0 max(24px,calc((100vw - 1180px)/2 + 32px));background:#030B16;color:rgba(255,255,255,.78);font-size:10px;letter-spacing:.11em;white-space:nowrap}
+.nav.is-scrolled,.nav--solid{background:rgba(6,21,42,.97);border:0;box-shadow:0 10px 34px rgba(0,0,0,.2)}
+.nav-inner{min-height:54px}
+.brand-logo{height:44px;width:auto;max-width:190px;object-fit:contain}
+.nav-links{gap:clamp(14px,2vw,30px);align-items:center}
+.nav-links a,.nav-links a:hover,.nav-links a.is-current{color:#fff;font-size:12px;letter-spacing:.01em}
+.nav-links a::after{display:none}
+.nav-links a:hover{opacity:.72}
+.nav-toggle-btn{color:#fff}
+@media(max-width:900px){.nav-links{gap:14px}.nav-links a{font-size:11px}}
+@media(max-width:700px){.nav:before{justify-content:center;padding:0 12px;font-size:8px;letter-spacing:.04em;content:"DINORT GROUP  ·  dinortgroup@gmail.com"} .nav{top:32px}.nav-links{background:#06152A;padding:10px 24px 22px;box-shadow:0 22px 44px rgba(0,0,0,.3)}.nav-links a{font-size:14px}.brand-logo{height:38px}}
+.hero{min-height:100svh;padding-top:150px;padding-bottom:110px;background:#06152A}
+.hero::before{background-image:linear-gradient(90deg,rgba(3,11,22,.82),rgba(3,11,22,.34) 54%,rgba(3,11,22,.72)),url("../media/showreel/poster.jpg");background-position:center;background-size:cover}
+.hero::after{background:linear-gradient(0deg,#06152A 0%,rgba(6,21,42,.08) 38%,rgba(6,21,42,.38) 100%)}
+.hero-eyebrow,.hero-tag{color:rgba(255,255,255,.82)}
+.hero-tag{max-width:640px;font-size:clamp(16px,2vw,21px)}
+.hero-logo img{width:clamp(230px,32vw,370px);filter:drop-shadow(0 12px 36px rgba(0,0,0,.32))}
+section{background:transparent}
+.mission{background:#fff;color:#06152A;min-height:58svh;padding:112px 0}
+.mission-text{color:#06152A;max-width:900px}
+.mission-text .word{color:#06152A}
+.mission-text .accent-word{color:#536174}
+.mission .eyebrow,.mission .section-sub{color:#536174}
+.showreel{background:#0B2038;color:#fff}
+.selected-work{background:#06152A;color:#fff}
+.selected-work .section-sub,.selected-work .eyebrow{color:rgba(255,255,255,.7)}
+.grid .card,.film-card,.cap-list .cap{background:#0B2038;color:#fff}
+.grid .card:hover,.film-card:hover,.cap-list .cap:hover{background:#102944}
+.card-name,.film-title,.film-cat,.film-desc,.film-kind{color:#fff}
+.card-desc,.film-desc,.film-kind{color:rgba(255,255,255,.72)}
+.philosophy{background:#fff;color:#06152A}
+.philosophy-lede{color:#06152A}
+.philosophy-lines p{color:#536174}
+.partner{background:#0B2038;color:#fff}
+.partner h1,.partner h2,.partner h3,.partner .eyebrow{color:#fff}
+.partner .page-lede,.partner p{color:rgba(255,255,255,.74)}
+input,textarea,select{background:#06152A;color:#fff;border-color:rgba(255,255,255,.22)}
+input::placeholder,textarea::placeholder{color:rgba(255,255,255,.48)}
+.btn,.submit-btn{border-color:rgba(255,255,255,.45);color:#fff}
+.btn:hover,.submit-btn:hover{background:rgba(255,255,255,.1)}
+footer{background:#030B16;color:#fff}
+footer .footer-col a,footer .footer-col span,footer .footer-bottom span,footer .footer-bottom a{color:rgba(255,255,255,.7)}
+footer .footer-col a:hover,footer .footer-bottom a:hover{color:#fff}
+.footer-tagline,.footer-col-title{color:rgba(255,255,255,.65)}
+@media(max-width:640px){.hero{min-height:90svh;padding-top:130px}.hero::before{background-position:58% center}.mission{padding:84px 0;min-height:auto}.selected-work{padding:80px 0}}
+@media(prefers-reduced-motion:reduce){.hero::before{transform:none}}
